@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Contact form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <div class="container" >
+    <h1>Contact Us</h1>
+
+    <form action="" >
+    
+      <div class="name">
+        <div class="first-name">
+          <label for="first-name">First Name </label>
+          <input type="text" name="first-name" >
+        </div>
+        <div class="last-name" >
+          <label for="last-name">Last Name  </label>
+          <input type="text" name="last-name">
+        </div>
+      </div>
+
+      <div class="email">
+        <label for="email">Email Address </label>
+        <input type="text" name="email">
+      </div>
+
+  
+      <div class="query-type">
+        <h4 class="label">Query Type ></h4>
+        <div class="query-options">
+          <div class="option">
+            <input type="radio" name="query-type" >
+            <label for="enquiry">General Enquiry</label>
+          </div>
+          <div class="option">
+            <input type="radio" name="query-type" >
+            <label for="support">Support Request</label>
+          </div>
+        </div>
+      </div>
+
+  
+      <div class="message">
+        <label for="message">Message </label>
+        <textarea name="message"></textarea>
+      </div>
+
+      <div class="contact-consent-container">
+        <div class="contact-consent">
+          <input type="checkbox" name="contact-consent" id="contact-consent" aria-required="true">
+          <label for="contact-consent" class="contact-consent-label">I consent to being contacted by the team. </label>
+        </div>
+      </div>
+      
+      <input type="button" value="Submit" >
+    </form>
+  </div>
+
+ 
+</body>
+</html>
